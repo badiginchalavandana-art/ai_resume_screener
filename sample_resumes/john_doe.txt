@@ -1,0 +1,25 @@
+John Doe
+Email: john.doe@email.com | Phone: +91-9876543210
+
+EDUCATION
+B.Tech in Computer Science, JNTU Hyderabad, 2024 | CGPA: 8.2
+
+SKILLS
+Python, Machine Learning, Deep Learning, NLP, scikit-learn, pandas, numpy,
+TensorFlow, PyTorch, spaCy, NLTK, SQL, Git, Docker, Flask, Streamlit,
+data visualization, matplotlib, seaborn, feature engineering, statistics
+
+EXPERIENCE
+Data Science Intern — ABC Analytics (6 months)
+- Built ML pipeline using scikit-learn for customer churn prediction
+- Performed NLP text classification using TF-IDF and logistic regression
+- Automated ETL pipeline processing 50K records daily using pandas
+
+Projects
+- Resume Screening System using TF-IDF and cosine similarity
+- Sentiment Analysis using BERT transformers
+- Stock price prediction using LSTM
+
+Certifications
+- Google Data Analytics Certificate
+- Coursera Machine Learning Specialization (Andrew Ng)

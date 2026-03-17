@@ -1,0 +1,22 @@
+Rahul Verma
+Email: rahul.verma@outlook.com | Phone: +91-7654321098
+
+EDUCATION
+B.E Computer Engineering, Osmania University, 2023 | CGPA: 7.5
+
+SKILLS
+Java, C++, Python, HTML, CSS, JavaScript, MySQL, Git
+
+EXPERIENCE
+Software Intern — Tech Startup (2 months)
+- Developed REST APIs using Java Spring Boot
+- Wrote unit tests and documented code
+- Participated in Agile scrum meetings
+
+Projects
+- Library Management System in Java
+- Basic portfolio website using HTML/CSS
+- Calculator app in Python
+
+Certifications
+- Oracle Java Certified
